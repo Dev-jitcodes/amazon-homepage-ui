@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon</title>
+    <title>Amazon.com</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
@@ -13,13 +13,13 @@
 </head>
 
 <body>
-    <header>
+    <heade-returnr>
         <div class="navbar">
             <div class="nav-logo border">
                 <div class="logo"></div>
             </div>
 
-            <div class="nav-address border" style="margin-left: 15px;">
+            <div class="nav-address border" style="margin-left: 8px;">
                 <p class="add-first">Deliver to</p>
                 <div class="add-icon">
                     <i class="fa-solid fa-location-dot"></i>
@@ -59,9 +59,9 @@
         </div>
 
         <div class="panel">
-            <div class="panel-all border">
+            <div class="panel-all border" id="openPanelBtn">
                 <i class="fa-solid fa-bars"></i>
-                <option>All</option>
+                <span>All</span>
             </div>
 
             <div class="panel-ops">
@@ -77,7 +77,7 @@
                 <p>Shop Deals in Electronics</p>
             </div>
         </div>
-    </header>
+    </heade-returnr>
 
     <div class="hero-section">
         <div class="hero-msg">
@@ -334,9 +334,7 @@
         </div>
     </section>
 
-    <footer>
-
-        <div class="footer-section-1">
+    <div class="footer-section-1">
             <div class="recommendations">
                 <p class="recommendations-title">See personalized recommendations</p>
                 <button class="sign-in-button">Sign in</button>
@@ -345,10 +343,10 @@
             <div class="back-to-top">
                 <a href="#">Back to top</a>
             </div>
-        </div>
+    </div>
 
 
-        <div class="footer-section-2">
+    <div class="footer-section-2">
             <div class="footer-links-container">
                 <div class="footer-link-col">
                     <h3>Get to Know Us</h3>
@@ -407,10 +405,10 @@
                     <button><span class="flag-icon"></span> United States</button>
                 </div>
             </div>
-        </div>
+    </div>
 
 
-        <div class="footer-section-3">
+    <div class="footer-section-3">
             <div class="footer-services">
                 <!-- Row 1 -->
                 <div class="service-item">
@@ -542,7 +540,7 @@
                     </a>
                 </div>
                 <!-- Row 4 -->
-                <div class="service-item">
+                <div class="service-item9">
                     <a href="#">
                         <span class="service-title">         </span>
                         <span class="service-desc">               <br>            </span>
@@ -573,20 +571,114 @@
                     </a>
                 </div>
             </div>
-            
-            <div class="footer-legal">
-                <div class="legal-links">
-                    <a href="#">Conditions of Use</a>
-                    <a href="#">Privacy Notice</a>
-                    <a href="#">Consumer Health Data Privacy Disclosure</a>
-                    <a href="#">Your Ads Privacy Choices <span style="background-color: #007185; color: white; padding: 0 4px; border-radius: 10px; font-size: 10px; font-weight: bold; margin-left: 3px;">✓x</span></a>
-                </div>
-                <div class="copyright">
-                    © 1996-2026, Amazon.com, Inc. or its affiliates
-                </div>
+    </div>
+    
+    <div class="footer-legal">
+        <div class="legal-links">
+            <a href="#">Conditions of Use</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Consumer Health Data Privacy Disclosure</a>
+            <a href="#">Your Ads Privacy Choices <span style="background-color: #007185; color: white; padding: 0 4px; border-radius: 10px; font-size: 10px; font-weight: bold; margin-left: 3px;">✓x</span></a>
+        </div>
+        <div class="copyright">
+            © 1996-2026, Amazon.com, Inc. or its affiliates
+        </div>
+    </div>
+    <!-- Side Panel Overlay -->
+    <div id="sidePanelOverlay" class="sidenav-overlay"></div>
+
+    <!-- Side Panel -->
+    <div id="sidePanel" class="sidenav">
+        <!-- Floating Close Button outside the Sidenav -->
+        <button id="closePanelBtn" class="sidenav-close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Sidenav Header -->
+        <div class="sidenav-header">
+            <i class="fa-solid fa-circle-user"></i>
+            <span>Hello, sign in</span>
+        </div>
+
+        <!-- Sidenav Scrollable Content -->
+        <div class="sidenav-content">
+            <!-- Group 1: Digital Content & Devices -->
+            <div class="sidenav-group">
+                <h3>Digital Content & Devices</h3>
+                <ul>
+                    <li><a href="#">Prime Video <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Amazon Music <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Kindle E-readers & Books <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Amazon Appstore <i class="fa-solid fa-chevron-right"></i></a></li>
+                </ul>
+            </div>
+
+            <hr class="sidenav-divider">
+
+            <!-- Group 2: Shop by Department -->
+            <div class="sidenav-group">
+                <h3>Shop by Department</h3>
+                <ul>
+                    <li><a href="#">Electronics <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Computers <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Smart Home <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Arts & Crafts <i class="fa-solid fa-chevron-right"></i></a></li>
+                </ul>
+                
+                <!-- Collapsible List under Shop by Department -->
+                <ul class="sidenav-collapse" id="collapseDept">
+                    <li><a href="#">Automotive <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Women's Fashion <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Men's Fashion <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Home and Kitchen <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Health and Household <i class="fa-solid fa-chevron-right"></i></a></li>
+                </ul>
+                
+                <a href="#" class="sidenav-toggle" data-target="collapseDept">
+                    <span>See all</span> <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                </a>
+            </div>
+
+            <hr class="sidenav-divider">
+
+            <!-- Group 3: Programs & Features -->
+            <div class="sidenav-group">
+                <h3>Programs & Features</h3>
+                <ul>
+                    <li><a href="#">Gift Cards <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Shop By Interest <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Amazon Live <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">International Shopping <i class="fa-solid fa-chevron-right"></i></a></li>
+                </ul>
+
+                <!-- Collapsible List under Programs & Features -->
+                <ul class="sidenav-collapse" id="collapsePrograms">
+                    <li><a href="#">Whole Foods Market <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Subscribe & Save <i class="fa-solid fa-chevron-right"></i></a></li>
+                    <li><a href="#">Credit & Payment Cards <i class="fa-solid fa-chevron-right"></i></a></li>
+                </ul>
+
+                <a href="#" class="sidenav-toggle" data-target="collapsePrograms">
+                    <span>See all</span> <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                </a>
+            </div>
+
+            <hr class="sidenav-divider">
+
+            <!-- Group 4: Help & Settings -->
+            <div class="sidenav-group">
+                <h3>Help & Settings</h3>
+                <ul>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#" class="sidenav-no-chevron"><i class="fa-solid fa-globe"></i>&nbsp; English</a></li>
+                    <li><a href="#" class="sidenav-no-chevron">🇺🇸 &nbsp;United States</a></li>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Sign in</a></li>
+                </ul>
             </div>
         </div>
-    </footer>
+    </div>
 
+    <script src="script.js"></script>
 </body>
 </html>
